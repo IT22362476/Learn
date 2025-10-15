@@ -1,0 +1,15 @@
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/bin/Debug/net8.0/Application.deps.json
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/bin/Debug/net8.0/Application.dll
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/bin/Debug/net8.0/Application.pdb
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/bin/Debug/net8.0/Domain.dll
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/bin/Debug/net8.0/Domain.pdb
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.csproj.AssemblyReference.cache
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.AssemblyInfoInputs.cache
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.AssemblyInfo.cs
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.csproj.CoreCompileInputs.cache
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Applicat.44B5EDA2.Up2Date
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.dll
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/refint/Application.dll
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/Application.pdb
+/Users/denuwansathsara/Documents/DOTNET_Angular/Application/obj/Debug/net8.0/ref/Application.dll
